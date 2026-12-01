@@ -54,7 +54,24 @@ entirely on your phone.
 
 ---
 
+## ☕ Support / Donate
 
+TriumphDiag is free and open source. If it saved you a dealer visit, a small crypto tip keeps it going 🙏
+
+| Coin | Network | Address |
+|------|---------|---------|
+| **BTC** | Bitcoin | `bc1qvnhkegkqf5qw5ud3udq3039wh9mt3a5nzekupz` |
+| **ETH** | Ethereum (ERC-20) | `0xACCe8e425D9FaF499781432A801662bE971958f6` |
+| **USDT** | Ethereum (ERC-20) | `0xACCe8e425D9FaF499781432A801662bE971958f6` |
+| **USDT** | Tron (TRC-20) | `TRr6ThimpaQ31gwNGXv8wLDb1nxDFrMRYa` |
+
+<p>
+  <img src="docs/donate/btc.png"  width="150" alt="BTC">
+  <img src="docs/donate/eth.png"  width="150" alt="ETH / USDT ERC-20">
+  <img src="docs/donate/tron.png" width="150" alt="USDT TRC-20">
+</p>
+
+> ⚠️ Send USDT only on the matching network: **ERC-20 → the ETH address**, **TRC-20 → the Tron address**. Sending on the wrong network means the funds are lost.
 
 ---
 
